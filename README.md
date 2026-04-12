@@ -5,7 +5,7 @@
 - 我是小猫🐱（可能）
 - 《[北京大学计算机基础能力手册](github.com/ZangXuanyi/getting-started-handout)》主要作者
 - 使用C++和Python，熟悉C#
-- 主力Arch Linux，但不排斥Windows。没有使用过mac,因此《手册》短期内没有讲述该系统的计划
-- 喜欢写文档和游玩桌游
+- 主力Arch Linux，已经停用Windows一年有余。mac仅作为MC服务器轻度使用过。
+- 喜欢写文档和游玩桌游（《散樱乱武》《阿纳克遗迹》）
 - 个人比较懒惰，不常上GitHub，可能一周上来看一次
-- 联系方式：zangxuanyi@qq.com或zangxuanyi@stu.pku.edu.cn
+- 联系方式：`zangxuanyi@qq.com` 或 `zangxuanyi@stu.pku.edu.cn`
